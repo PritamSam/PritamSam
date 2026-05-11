@@ -1,16 +1,13 @@
-## Hi there 👋
+# Hi, I'm Pritam 👋
 
-<!--
-**PritamSam/PritamSam** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 💻 About Me
+- Software Development in Test/Senior Automation Test Professional
+- Learning Devops skillset and Cloud Computing
 
-Here are some ideas to get you started:
+## 🛠 Skills
+- Playwright, Cypress, Selenium, API Testing
+- Java, Javascript
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📫 Contact
+- 📧 Email: Pritamsam17@gmail.com
+- 💼 LinkedIn: www.linkedin.com/in/pritam-samanta-021896189
